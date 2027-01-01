@@ -1,4 +1,4 @@
-# Analog Front-End (AFE) Signal Conditioner for ECG Sensors
+# 3-Op-Amp Instrumentation Amplifier: Design and LTspice Simulation
 
 ## 🎯 Project Objective
 
