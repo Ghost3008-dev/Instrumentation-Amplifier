@@ -1,14 +1,10 @@
 # Analog Front-End (AFE) Signal Conditioner for ECG Sensors
 
 ## 🎯 Project Objective
-Designed and simulated a complete Analog Front-End (AFE) in LTspice to condition weak biological signals. The objective is to amplify a low-voltage differential signal (10mV) to a readable logic level (~1V) while rejecting environmental Common-Mode Noise (e.g., 50Hz/60Hz AC mains) and filtering out high-frequency artifacts.
 
-## 🛠️ Circuit Architecture (3-Stage Design)
-1. **High-Impedance Input Buffer:** Prevents loading of the sensitive biological sensor.
-2. **Difference Amplifier:** Rejects common-mode noise (CMRR) and provides a clean single-ended output. 
-3. **Passive RC Low-Pass Filter:** Eliminates high-frequency noise and stabilizes the final signal.
+Design and simulate an instrumentation amplifier in LTspice to condition weak differential signals such as ECG. The circuit amplifies a low-voltage differential input (10 mV) to a readable level (~1 V) while rejecting common-mode noise like 50/60 Hz AC mains interference, and is followed by filtering to remove high-frequency artifacts.
 
----
+The design is evaluated through three simulations: transient gain, CMRR (common-mode rejection ratio) and an AC frequency sweep.
 
 ## 🧮 Design Mathematics 
 
